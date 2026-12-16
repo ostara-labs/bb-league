@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   pr-meta:
-    uses: ostara-labs/devtools/.github/workflows/pr-meta.yml@004c5be3cc3ec0ad9387c76a02586cc979a8a83c # v1.13.6
+    uses: ostara-labs/devtools/.github/workflows/pr-meta.yml@6c30b94d9325258fc307754dd2867dcb5e168647 # v1.15.1
